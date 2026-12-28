@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Ejecutivo": "Francisco Hill",
+    "NameFile": "Francisco.jpg"
+  },
+  {
+    "Id": 2,
+    "Ejecutivo": "Antonio Lopez",
+    "NameFile": "Antonio.jpg"
+  },
+  {
+    "Id": 3,
+    "Ejecutivo": "Karina Cisneros",
+    "NameFile": "Karina.jpg"
+  },
+  {
+    "Id": 4,
+    "Ejecutivo": "Raul Fernandez",
+    "NameFile": "Raul.jpg"
+  },
+  {
+    "Id": 5,
+    "Ejecutivo": "Susana Lastras",
+    "NameFile": "Susana.webp"
+  },
+  {
+    "Id": 6,
+    "Ejecutivo": "Esteban Montejo",
+    "NameFile": "Esteban.webp"
+  }
+]
